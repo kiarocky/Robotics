@@ -1,0 +1,26 @@
+{
+  "steps": 748,
+  "converged": true,
+  "position_error": 4.87997293637841e-05,
+  "heading_error": 0.019853631051558907,
+  "start": [
+    1.0,
+    1.0,
+    0.0
+  ],
+  "goal": [
+    8.0,
+    7.0,
+    1.5707963267948966
+  ],
+  "dt": 0.01,
+  "gains": {
+    "rho": 3.0,
+    "alpha": 8.0,
+    "beta": -1.5
+  },
+  "speed_limits": {
+    "linear": 2.0,
+    "angular": 2.5
+  }
+}

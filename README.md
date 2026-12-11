@@ -2,6 +2,10 @@
 
 A reproducible simulation of the stationary **10-armed bandit** problem. It compares three epsilon-greedy policies and shows how exploration changes reward and the rate of selecting the best action.
 
+## Other robotics examples
+
+- [Move to Pose](Move_to_Pose/README.md) — a deterministic unicycle-model simulation using a proportional controller to reach a target position and heading.
+
 ## Results preview
 
 The chart below is generated from 2,000 independent runs with a fixed random seed. Each run uses the **same randomly drawn bandit** for all three policies, so the comparison is not confounded by giving each policy an easier or harder set of actions.
