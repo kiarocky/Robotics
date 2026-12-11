@@ -25,4 +25,4 @@ The controller uses gains `Kp_rho=3`, `Kp_alpha=8`, `Kp_beta=-1.5`, and `dt=0.01
 
 ## Source material
 
-`Kia_Simulation_Trajectories.ipynb` is the supplied trajectory notebook with saved cell outputs stripped; `move_to_pose_original.py` preserves the supplied script. The source notebook repeated nearly identical code cells, used an interactive `%matplotlib notebook` magic, and sampled random poses without a fixed seed, so the cleaned script is the recommended entry point.
+`Move_to_Pose.ipynb` is the clean notebook entry point and calls the same bounded, reproducible simulation as the command-line script. The repository keeps one maintained implementation; the older duplicated interactive versions are excluded.
